@@ -36,6 +36,45 @@ Want to keep a pinout handy
 
 <img src="./devlog-images/oc-bottom.png"/>
 
+8:19 PM
+
+typed out the blink.v myself the ; is weird with the indents
+
+reg[25:0] is flip-flops holding a number
+
+always posedge rising clock edge 48 million times a second (fuck)
+
+<= every register updates together at clock edge, use in clocked blocks
+
+I'm a rote learner unfortunately so I gotta write shit down to retain it
+
+I'm reading off what Claude has
+
+assign permanent wire connection
+
+LED is active low, 0 is off
+
+red and blue are off since they're assigned 1
+
+regarding sites eg. "A9"
+
+```
+     1  2  3  4  5  6  7  8  9 ...
+A    .  .  .  .  .  .  .  .  A9      ← 48 MHz clock
+B    .  .  .  .  .  .  .  .  .
+...
+J    .  .  J3 .  .  .  .  .  .       ← blue LED
+K    .  .  .  K4 .  .  .  .  .       ← red LED
+L    .  .  .  .  .  .  .  .  .
+M    .  .  M3 .  .  .  .  .  .       ← green LED
+```
+
+letter is row, number is column
+
+mapping code to physical location on board
+
+
+
 ---
 
 ### 12/04/2026
