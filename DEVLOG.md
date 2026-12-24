@@ -26,7 +26,15 @@ PCF physical constraints file
 
 connects names in Verilog to physical pins on chip
 
+8:05 PM
 
+At some point I'm going to solder some female headers on this board
+
+Want to keep a pinout handy
+
+<img src="./devlog-images/oc-top.png"/>
+
+<img src="./devlog-images/oc-bottom.png"/>
 
 ---
 
