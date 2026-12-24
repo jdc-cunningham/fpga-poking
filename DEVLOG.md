@@ -73,7 +73,9 @@ letter is row, number is column
 
 mapping code to physical location on board
 
+9;26 PM
 
+Alright so I want to jump into controlling hardwar next I've got like 11 days off so I have time lol
 
 ---
 
